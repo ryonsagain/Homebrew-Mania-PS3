@@ -10,7 +10,7 @@ Version 1.0 — initial PlayStation 3 release, December 2026.
 
 **Title ID:** HMAN00079  
 **Resolution:** Native 1080p  
-**Status:** Initial release tested by the developer; credits-only clean rebuild and package verification completed. Public distribution pending final review.
+**Status:** Initial release tested by the developer; credits-only clean rebuild and package verification completed. Release assets staged for publication.
 
 ## Features
 
@@ -25,7 +25,7 @@ Version 1.0 — initial PlayStation 3 release, December 2026.
 
 ## License
 
-Homebrew Mania's intended project license follows the PS4 and PS5 editions: **GNU General Public License v3.0 or later (GPL-3.0-or-later)**. See [LICENSE](LICENSE) for the GPL v3 text and [third-party notices](THIRD_PARTY_NOTICES.md) for dependency and asset licensing. Third-party materials retain their applicable licenses; this notice does not grant rights to redistribute materials not owned or authorized by the project. The final licensing and redistribution review remains pending. Matching source and build materials must be made available as required by the applicable licenses.
+Homebrew Mania's intended project license follows the PS4 and PS5 editions: **GNU General Public License v3.0 or later (GPL-3.0-or-later)**. See [LICENSE](LICENSE) for the GPL v3 text and [third-party notices](THIRD_PARTY_NOTICES.md) for dependency and asset licensing. Third-party materials retain their applicable licenses; this notice does not grant rights to redistribute materials not owned or authorized by the project. The developer confirms permission for reused assets and has prepared the third-party source and build-support bundles. Third-party materials retain their applicable terms. Matching source and build materials must be made available as required by the applicable licenses.
 
 ## Project status
 
@@ -45,7 +45,7 @@ Thank you to the developers, artists and contributors of these projects. Homebre
 
 ## Public release
 
-Version 1.0 is the initial PS3 release. The final credits-only build has been packaged and checksum-verified locally. Public release remains pending dependency-license and asset redistribution review.
+Version 1.0 is the initial PS3 release. The final credits-only build has been packaged and checksum-verified locally. The developer reports that the binary, project source, third-party source, build-support archive and their checksums have been uploaded to the release draft.
 
 - [GitHub Releases](https://github.com/ryonsagain/Homebrew-Mania-PS3/releases)
 - [Installation guide](INSTALL.md)
