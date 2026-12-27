@@ -10,7 +10,7 @@ Version 1.0 — initial PlayStation 3 release, December 2026.
 
 **Title ID:** HMAN00079  
 **Resolution:** Native 1080p  
-**Status:** Initial release built and tested by the developer; final acknowledgment update and publication checks pending.
+**Status:** Initial release tested by the developer; credits-only clean rebuild and package verification completed. Public distribution pending final review.
 
 ## Features
 
@@ -29,7 +29,7 @@ Homebrew Mania's intended project license follows the PS4 and PS5 editions: **GN
 
 ## Project status
 
-The PS3 edition is a native, independent Homebrew Mania build. The initial local v1.0 package and source archive passed checksum verification. The maintenance development kit is preserved privately.
+The PS3 edition is a native, independent Homebrew Mania build. The refreshed v1.0 package (128 MB), matching source archive and private maintenance DevKit passed checksum verification. A clean compile/link and complete package rebuild succeeded after restoring the Cg library path. The maintenance development kit is preserved privately.
 
 See [credits](CREDITS.md), [changelog](CHANGELOG.md) and [development notes](docs/DEVELOPMENT.md).
 
@@ -45,7 +45,7 @@ Thank you to the developers, artists and contributors of these projects. Homebre
 
 ## Public release
 
-Version 1.0 is the initial PS3 release. Final release package publication is pending the acknowledgment update, package verification and redistribution review.
+Version 1.0 is the initial PS3 release. The final credits-only build has been packaged and checksum-verified locally. Public release remains pending dependency-license and asset redistribution review.
 
 - [GitHub Releases](https://github.com/ryonsagain/Homebrew-Mania-PS3/releases)
 - [Installation guide](INSTALL.md)
