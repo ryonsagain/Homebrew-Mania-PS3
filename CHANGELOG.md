@@ -14,4 +14,4 @@ The initial native PlayStation 3 edition of Homebrew Mania, developed by Ryonsag
 - User data organized under `/dev_hdd0/StepMania/`.
 - Final acknowledgments expanded to include FFmpeg, zlib and Mbed TLS, with Luna Arrows / Starburst kept last.
 
-The initial v1.0 package and source archive were checksum-verified locally. Publication of the final credits build remains pending final package verification, redistribution and dependency-license review.
+The final credits-only v1.0 build was cleanly compiled and packaged. The 128 MB package, matching source archive and private maintenance DevKit passed local checksum verification. Public distribution remains pending dependency-license and asset redistribution review.
