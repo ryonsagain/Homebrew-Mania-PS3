@@ -55,7 +55,7 @@ Install the PKG through your compatible PS3 homebrew environment. Organize your 
 
 ## Related projects
 
-- [Homebrew Mania for PS4](https://github.com/ryonsagain/Homebrew-Mania)
-- [Homebrew Mania for PS5](https://github.com/ryonsagain/Homebrew-Mania-PS5)
+- [Homebrew Mania for PS4](https://github.com/ryonsagain/Homebrew-Mania) — [Releases](https://github.com/ryonsagain/Homebrew-Mania/releases)
+- [Homebrew Mania for PS5](https://github.com/ryonsagain/Homebrew-Mania-PS5) — [Releases](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases)
 
 **Luna Arrows / Starburst — creative design with ChatGPT (OpenAI).**
