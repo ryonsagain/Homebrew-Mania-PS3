@@ -4,14 +4,14 @@ Homebrew Mania PS3 v1.0 is intended for PlayStation 3 systems with a compatible 
 
 ## Download and install
 
-1. Once published, download the PS3 package from [GitHub Releases](https://github.com/ryonsagain/Homebrew-Mania-PS3/releases).
+1. Download the PS3 package from the [official v1.0 release](https://github.com/ryonsagain/Homebrew-Mania-PS3/releases/tag/v1.0).
 2. Verify the SHA-256 checksum supplied with the release.
 3. Transfer the PKG to your PS3 and install it using the package installer provided by your existing homebrew environment.
 4. Launch Homebrew Mania from the XMB.
 
 **Title ID:** HMAN00079
 
-Release files are not yet published. Compatibility with every PS3 model and firmware/homebrew configuration has not been independently verified.
+Version 1.0 is available as a public pre-release. Compatibility with every PS3 model and firmware/homebrew configuration has not been independently verified.
 
 ## Songs
 
