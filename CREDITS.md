@@ -7,6 +7,7 @@ Developed by **Ryonsagain with AI assistance**. Inspired by [StepMania](https://
 - [StepMania](https://github.com/stepmania/stepmania) — foundational four-panel rhythm game, chart formats and gameplay conventions. [Website](https://www.stepmania.com/). Thanks to Chris Danford, Glenn Maynard, Steve Checkoway and the StepMania and sm-ssc contributors.
 - [ITGmania](https://github.com/itgmania/itgmania) — gameplay, timing and evaluation reference (v1.3.0). [Website](https://www.itgmania.com/). Thanks to the developers, maintainers and community contributors.
 - [Simply Love](https://github.com/Simply-Love/Simply-Love-SM5) — theme, interface and visual design reference (v5.9.0). Original theme by hurtpiggypig; thanks to the Simply Love SM5 team and community.
+- [Mute](https://mutesims.tumblr.com/) — original Simply Love music loops and Arrows visual assets; see [upstream Arrows attribution](https://github.com/Simply-Love/Simply-Love-SM5/blob/master/Graphics/_VisualStyles/Arrows/attribution-Arrows.txt). Other Simply Love music and artwork retain their individual upstream credits.
 - [OpenOrbis](https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain) — original PS4 project foundations and homebrew community.
 - [Lua](https://www.lua.org/) — PUC-Rio; [stb](https://github.com/nothings/stb) — Sean Barrett and contributors, including stb_vorbis.
 - [Noto fonts](https://github.com/notofonts) — Noto font contributors.
